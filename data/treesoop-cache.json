@@ -1,8 +1,78 @@
 {
   "version": "3.3.0",
-  "generated_at": "2026-12-01T10:55:32Z",
-  "generated_kst": "2026-12-01 19:55:32",
+  "generated_at": "2026-12-02T09:01:27Z",
+  "generated_kst": "2026-12-02 18:01:27",
   "posts": [
+    {
+      "date": "2026-12-02",
+      "postUrl": "https://treesoop.com/blog/ai-news-2026-12-02",
+      "entries": [
+        {
+          "title": "앤트로픽 격자 논문 공개, 양자내성암호는 여전히 안전",
+          "paragraphs": [
+            "지난주 소문으로만 돌던 앤트로픽의 격자 암호 연구가 11월 30일 공개됐습니다. 앤트로픽은 격자 기반 암호에 관한 수학 논문 4편과 Lean 정형화 코드를 GitHub anthropics/formal-math 저장소에 올렸습니다. 핵심은 NIST 표준 ML-KEM·ML-DSA의 바탕인 Module-LWE·Module-SIS 문제를 준다항(quasi-polynomial) 시간에 푸는 양자 알고리즘입니다.",
+            "클라우드플레어는 \"양자내성암호는 여전히 안전하다\"는 글에서 이 공격이 실용적 위협이 아니라고 정리했습니다. 수십억 개의 논리 큐비트가 필요하고, 실제 파라미터에서는 2의 1000제곱 이상의 연산이 드는 이른바 '갤럭틱 알고리즘'이라 기존 고전 공격보다도 훨씬 느리다는 설명입니다. 같은 날 암호학자 모임 CIRG도 첫 평가문을 내고 \"고전 공격과 비구조 격자에 대한 개선은 없었다\"며 양자내성암호 전환을 계속하라고 권고했습니다. 다만 가능한 한 높은 보안 레벨을 쓰고, 서로 다른 수학 기반을 섞은 하이브리드 방식을 쓰라고 덧붙였습니다."
+          ],
+          "sourceUrl": "https://blog.cloudflare.com/pq-is-still-safe/"
+        },
+        {
+          "title": "아모데이, 프론티어 AI 법안 5원칙 제안",
+          "paragraphs": [
+            "앤트로픽 CEO 다리오 아모데이가 9월 에세이의 후속편 \"We Must Pace the Frontier, Part 2\"를 올렸습니다. 이번에는 구체적인 입법 원칙 다섯 가지를 내놨습니다. 위험 평가 의무화, 정부나 인가받은 제3자의 의무 테스트·감사, 직원 수준 접근권을 가진 내장 평가자, 완전한 재귀적 자기개선(RSI)을 막는 속도 제한, 그리고 업계 전체의 역량 발전 속도 조절입니다.",
+            "규제는 프론티어에 가까운 기업에만 적용해야 하고, 기존 불법행위 책임을 약화시키면 안 된다는 점도 강조했습니다. 아모데이는 이 다섯 가지를 가능한 한 연방 차원에서 통과시키는 것을 CEO로서 최우선 과제로 삼겠다고 밝혔습니다."
+          ],
+          "sourceUrl": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+        },
+        {
+          "title": "오픈AI \"초지능에 지능 상한 둬야\"",
+          "paragraphs": [
+            "오픈AI도 같은 시기에 \"사람이 미래의 통제권을 쥐어야 한다\"는 입장문을 냈습니다. 두 가지 원칙을 제안합니다. 첫째, 초지능이 사람에 비해 얼마나 똑똑해질 수 있는지에 단계적으로 조정되는 상한을 둡니다. 둘째, 역량 임계점을 넘을 때마다 충분한 안전장치를 입증하도록 합니다.",
+            "임계점 측정 기준으로는 지난주 공개한 퍼플렉시티 지표를 다른 평가와 함께 쓰자고 제안했습니다. 9월에 가장 강력한 모델의 학습과 평가를 멈추고 안전 작업을 했다는 사실도 밝혔습니다. 글은 \"인류의 통제권을 내주는 방식으로 초지능을 만드느니 차라리 만들지 않겠다\"는 문장으로 끝납니다."
+          ],
+          "sourceUrl": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+        },
+        {
+          "title": "AGENTS.md, 1년 새 70배 늘었다",
+          "paragraphs": [
+            "워싱턴대 레샵 샤르마가 GitHub 코드 검색으로 에이전트 지침 파일을 셌습니다. AGENTS.md는 2025년 8월 약 2만 개에서 2026년 11월 140만 개로 늘었습니다. 1년 넘게 매달 3분의 1씩 증가한 셈입니다. CLAUDE.md도 9월 70만 개에서 11월 110만 개로 늘었고, 저장소 루트 기준으로는 CLAUDE.md가 AGENTS.md보다 조금 더 많습니다.",
+            "스타 상위 100개 저장소 중 52곳이 지침 파일을 두고 있고, torvalds/linux도 AGENTS.md를 추가했습니다. 이 파일들의 커밋 중 15.3%는 AI가 직접 썼습니다. 다만 지침 파일은 강제력이 없어서, 저자들은 규칙을 실행 가능한 검사로 바꿔 주는 InstructGuard를 함께 소개했습니다."
+          ],
+          "sourceUrl": "https://homes.cs.washington.edu/~reshabh/posts/exponential-rise-of-agent-instruction-files.html"
+        },
+        {
+          "title": "에이전트 하네스 4종을 그림으로 해부",
+          "paragraphs": [
+            "『An Illustrated Guide to AI Agents』 저자 마르텐 흐로텐도르스트가 Pi, OpenCode, Hermes, OpenClaw 네 하네스의 소스 코드를 30여 장의 그림으로 뜯어봤습니다. 같은 LLM을 넣어도 하네스에 따라 완전히 다른 에이전트가 된다는 게 출발점입니다.",
+            "600줄짜리 교육용 TinyAgent에서 시작해, 미니멀한 Pi, 공유 서버로 여러 클라이언트를 다루는 OpenCode, 스킬을 메모리로 되돌리는 Hermes, 30개 넘는 채팅 채널을 붙이는 OpenClaw 순으로 복잡도를 올려 갑니다. 하네스를 고르거나 직접 만들려는 개발자에게 좋은 지도입니다."
+          ],
+          "sourceUrl": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses"
+        },
+        {
+          "title": "조지 호츠 \"AI가 이제 나보다 똑똑하다\"",
+          "paragraphs": [
+            "tinygrad를 만든 조지 호츠(geohot)가 \"AI가 이제 나보다 똑똑하다\"는 글을 썼습니다. GPT-6.2 Astra는 작은 코드 블록에서 자신보다 나은 풀이를 자주 내고, Gemini Neon은 GPU 커널 작성에서 처음으로 자신을 앞섰다고 합니다. Fable 5.2가 여러 Opus를 지휘해 만든 tinygrad 서버도 자신이 만든 것보다 성능이 좋았다고 전했습니다.",
+            "그는 이 변화를 보며 AI 안전을 더 진지하게 받아들이게 됐다고 썼습니다. 다만 AI를 멈추자는 주장은 권력 집중으로 이어질까 우려된다고 했습니다. 지금은 Kimi K3.1을 자기 장비의 tinygrad로 돌리고 있다고 덧붙였습니다."
+          ],
+          "sourceUrl": "https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html"
+        },
+        {
+          "title": "헤츠너, EU 전용 추론 API 출시",
+          "paragraphs": [
+            "독일 호스팅 업체 헤츠너가 OpenAI 호환 추론 API를 내놨습니다. 오픈 웨이트 모델만 제공하고, 모든 모델을 자체 EU 데이터센터에서 돌립니다. 채팅 기록과 출력을 저장하지 않는 제로 데이터 보존을 내세웁니다.",
+            "구독료 없이 토큰 단위로 과금하고, 사용 한도를 직접 정할 수 있으며 반복 프롬프트에는 캐싱 할인을 줍니다. GLM 5.3 Flash 등 오픈 모델을 쓸 수 있어, GDPR 때문에 미국 API를 쓰기 어려운 팀에게 현실적인 선택지가 생겼습니다."
+          ],
+          "sourceUrl": "https://www.hetzner.com/ai/inference-api/"
+        },
+        {
+          "title": "에이전트 글 다듬는 편집기 Draftmux",
+          "paragraphs": [
+            "Draftmux는 코딩 에이전트가 쓴 PR 설명, 이슈, 슬랙 공지를 다듬는 데스크톱 편집기입니다. 세션에서 /draftmux 팀 슬랙 공지라고 치면 대화를 포크해 지금까지의 맥락으로 초안을 씁니다.",
+            "왼쪽에서 마크다운을 고치고 가운데에서 GitHub·슬랙·리치텍스트 미리보기를 보며, 오른쪽에서 초안 담당 에이전트와 대화합니다. 텍스트를 선택해 줄이거나 조이는 기능도 있고, 다 되면 대상 형식으로 복사하거나 에이전트에게 \"이슈 올려\"라고 넘기면 됩니다."
+          ],
+          "sourceUrl": "https://draftmux.raine.dev/"
+        }
+      ]
+    },
     {
       "date": "2026-12-01",
       "postUrl": "https://treesoop.com/blog/ai-news-2026-12-01",
@@ -71,6 +141,7 @@
             "AI 에이전트를 실제 업무에 붙이는 일은 도구보다 검증과 운영 설계에서 막히는 경우가 많습니다. 나무숲(TreeSoop)은 기업 맞춤 AI 에이전트와 자동화 시스템을 설계·구축합니다. 도입을 고민 중이라면 treesoop.com에서 문의해 주세요.",
             "관련 서비스: 기술 의사결정, 같이 짚어드립니다",
             "카카오 알림톡 자동화 2026 — 발송은 공식 딜러사를 거치고, 갈림길은 「정보성인가」다",
+            "2026년 12월 2일 AI 뉴스 — 앤트로픽 격자 논문, 아모데이 AI 법안 5원칙, AGENTS.md 70배",
             "포항공대, 카이스트 및 세계 TOP 1% 공대 출신 엔지니어로 구성된 AI-Native Team. Claude Code 기반 에이전트 개발 루프로 일하는 AI 개발사입니다.",
             "경기도 성남시 분당구 판교역로 109A동 143호네이버 지도에서 보기 →070-8064-3349official@treesoop.com카카오톡 채널GitHubLinkedIn© 2026 TreeSoop. All rights reserved.",
             "트리숲"
