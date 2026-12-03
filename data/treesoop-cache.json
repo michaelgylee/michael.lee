@@ -1,8 +1,78 @@
 {
   "version": "3.3.0",
-  "generated_at": "2026-12-02T09:01:27Z",
-  "generated_kst": "2026-12-02 18:01:27",
+  "generated_at": "2026-12-03T11:35:07Z",
+  "generated_kst": "2026-12-03 20:35:07",
   "posts": [
+    {
+      "date": "2026-12-03",
+      "postUrl": "https://treesoop.com/blog/ai-news-2026-12-03",
+      "entries": [
+        {
+          "title": "아마존 첫 오픈웨이트 모델 Ergo",
+          "paragraphs": [
+            "아마존 Frontier Model Research 팀이 Ergo를 공개했습니다. 엔터프라이즈 에이전트와 소프트웨어 개발에 맞춘 추론 모델이고, 가중치를 통째로 풀었습니다. 무료 라이선스로 직접 돌리고, 파인튜닝하고, 상용 제품에 넣을 수 있습니다.",
+            "DeepSWE에서 74.2점으로 Kimi K3.1 Pro(77.9) 다음이고 Opus 5.5(71.3)와 GPT-6 Astra(71.2)보다 높게 나왔습니다. 아마존은 보고한 코딩 벤치마크 7개 모두에서 미국산 오픈웨이트 모델 1위라고 밝혔습니다. 속도와 비용도 강조합니다. AI SWE 과제 하나에 평균 14.3분, 1.41달러가 들어 Kimi K3.1 Pro보다 50% 빠르고 10%쯤 쌉니다. 가중치는 Hugging Face Amazon-FMR/Ergo에 있습니다."
+          ],
+          "sourceUrl": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "title": "오픈AI·AWS, re:Invent에서 협력 확대",
+          "paragraphs": [
+            "오픈AI가 re:Invent에 맞춰 AWS와의 협력을 넓혔습니다. 핵심은 보안입니다. 자격을 갖춘 AWS 고객은 Amazon Bedrock에서 Daybreak Red로 GPT-6 Cyber를, Daybreak Blue로 GPT-6 Sol·Luna를 써서 자기 앱의 취약점을 찾고 방어를 시험할 수 있습니다. GPT-6.2 Cyber도 곧 Bedrock에 들어옵니다.",
+            "AWS Continuum이 찾아낸 취약점과 근거를 Daybreak를 거쳐 코덱스로 가져와 패치를 검증하는 흐름도 생겼습니다. 두 회사 엔지니어가 고객 환경에 함께 들어가는 공동 엔지니어링 프로그램, 그리고 AWS AI Factories로 고객 데이터센터 안에서 오픈AI 모델을 돌리는 옵션도 발표했습니다. 오픈AI는 Bedrock에 들어온 지 6개월이 안 됐는데 가장 빠르게 큰 공급자가 됐다고 밝혔습니다."
+          ],
+          "sourceUrl": "https://openai.com/index/openai-aws-reinvent-2026"
+        },
+        {
+          "title": "챗GPT dots, 플러스 사용자 전 세계로",
+          "paragraphs": [
+            "오픈AI의 선제형 비서 dots가 전 세계 ChatGPT Plus 사용자에게 열렸습니다. EEA·영국·스위스까지 넓혀서 이제 Plus, Pro, Business Standard, Business Premium에서 쓸 수 있고 Enterprise에서는 기본으로 켜집니다.",
+            "dots는 시키는 일만 하는 게 아니라 맡은 책임을 계속 챙기는 비서입니다. 이메일·슬랙·팀즈·회의록에서 내가 한 약속을 추적해 후속 메일 초안을 쓰고, 평일 아침마다 캘린더와 메시지를 보고 오늘 결정할 일을 정리합니다. 영수증을 뒤져 가격이 내려간 물건의 환불이나 가격 보상을 찾아 주는 식의 개인 업무도 합니다."
+          ],
+          "sourceUrl": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+        },
+        {
+          "title": "클로드 5분 캐시, 쉬는 사이 청구액 23%가 날아갔다",
+          "paragraphs": [
+            "Requesty가 10월 24일부터 11월 22일까지 30일 동안 코딩 에이전트 트래픽을 분석했습니다. 클로드 코드, OpenCode, 코덱스, Pi, Kilo를 합쳐 보니 클로드 청구액의 23.1%가 개발자가 자리를 비운 사이 만료된 프롬프트 캐시를 다시 쓰는 데 들었습니다. GPT는 9.3%였습니다.",
+            "차이는 기본 TTL에서 나옵니다. 클로드는 5분, GPT는 30분입니다. 5~30분 쉬었을 때 클로드는 청구액의 15.2%를, GPT는 0.8%를 잃었습니다. 21만 토큰짜리 Opus 5.5 세션에서 8분 쉬면 0.04달러짜리 캐시 읽기가 1.05달러짜리 캐시 쓰기로 바뀝니다. 실측으로도 앤트로픽 API의 캐시 적중률은 5분 직전 98.4%에서 5분 15초 이후 6.5%로 뚝 떨어졌습니다. 긴 세션이라면 1시간 TTL 옵션을 검토할 만합니다."
+          ],
+          "sourceUrl": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+        },
+        {
+          "title": "딥마인드 CellGemma, 세포 반응을 예측하는 오픈 모델",
+          "paragraphs": [
+            "구글 딥마인드가 CellGemma를 공개했습니다. 사람 세포가 약물에 어떻게 반응하는지 예측하는 모델로, 연구자가 수천 가지 치료 전략을 실험실에 들어가기 전에 가상으로 시험할 수 있게 해 줍니다. 목표는 새 항암 치료제 발굴을 앞당기는 것입니다.",
+            "Gemma 4 E4B 아키텍처 위에 만들어서 워크스테이션 GPU 한 장으로 대규모 가상 스크리닝을 돌릴 수 있습니다. 논문과 Colab 노트북, Hugging Face 데모가 함께 나왔습니다."
+          ],
+          "sourceUrl": "https://deepmind.google/models/gemma/cellgemma/"
+        },
+        {
+          "title": "Caveling-2-Mini, 생각을 줄인 Inkling 2 Mini",
+          "paragraphs": [
+            "씽킹머신의 Inkling-2-Mini는 총 26B, 활성 3.4B 파라미터의 루프형 MoE에 100만 토큰 컨텍스트를 갖춘 작은 모델입니다. 다만 답을 몇 번씩 다시 확인하느라 오래 생각하는 게 약점이었습니다. caveman.so가 이걸 후학습해서 반복 자기 검증과 막다른 추론을 덜어낸 Caveling-2-Mini를 내놨습니다.",
+            "2D 웹 RPG를 만든 뒤 Three.js 3D 버전으로 바꾸는 과제에서 Caveling-2-Mini는 16만 7천 토큰, 19.5분에 끝냈습니다. 원본은 33만 7천 토큰, 41.3분이 걸렸습니다. 토큰은 50% 덜 쓰고 2.12배 빨랐는데 정확도는 거의 그대로입니다. 프롬프트와 가중치가 같이 공개됐습니다."
+          ],
+          "sourceUrl": "https://caveman.so/news/introducing-caveling-2-mini"
+        },
+        {
+          "title": "사이먼 윌리슨 \"그림은 이미지 모델보다 코드로\"",
+          "paragraphs": [
+            "사이먼 윌리슨이 2026년 하반기 프런티어 LLM들이 시각 추론과 디자인을 훨씬 잘하게 됐다고 짚었습니다. 그래서 이미지 생성 모델 대신 텍스트 모델에게 SVG나 HTML 캔버스 코드로 그림을 그리게 하는 편이 더 쓸모 있다는 주장입니다.",
+            "예시로 Gemini 4 Neon에게 카카포 복원 사업 홍보 포스터를 1970년대 그래픽 스타일 SVG로 만들게 했습니다. 모델이 검색으로 사실을 확인해 넣었고, 결과물은 텍스트를 바로 고치거나 Inkscape·일러스트레이터로 열어 손볼 수 있습니다. 다이어그램이나 문서용 그림이 필요할 때 바로 써먹을 수 있는 방법입니다."
+          ],
+          "sourceUrl": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+        },
+        {
+          "title": "AI가 쓰는 쓰레기 코드, 순위를 매겼다",
+          "paragraphs": [
+            "Ohad Ravid가 LLM이 자주 만드는 '슬롭' 코드 패턴을 모아 위험도별로 정리했습니다. 슬롭은 통계적으로는 그럴듯하지만 아무 가치가 없는 코드를 말합니다. 그는 지금도 코드를 직접 읽는다며 실제로 본 패턴과 해결책을 함께 적었습니다.",
+            "뭐든 다 하는 MacGyver Class, 겉만 있는 Load-bearing Façade, 일어날 수 없는 경우까지 검사하는 Paranoia-Driven Tests, 몰래 딕셔너리를 끼워 넣는 Sneaky Dict Side Dish, 정규식으로 XML 파싱하기 등이 목록에 있습니다. AI가 짠 코드를 리뷰할 때 체크리스트로 쓰기 좋습니다."
+          ],
+          "sourceUrl": "https://ohadravid.github.io/posts/2026-11-list-of-slop/"
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "postUrl": "https://treesoop.com/blog/ai-news-2026-12-02",
@@ -314,76 +384,6 @@
             "트리숲"
           ],
           "sourceUrl": "https://www.iankduncan.com/engineering/2026-11-19-smart-people-who-give-a-shit-use-tools"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "postUrl": "https://treesoop.com/blog/ai-news-2026-11-24",
-      "entries": [
-        {
-          "title": "GLM-5.4, 레이어를 두 번 도는 루프 트랜스포머",
-          "paragraphs": [
-            "Z.ai가 루프 트랜스포머 구조를 적용한 첫 플래그십 모델 GLM-5.4를 공개했습니다. GLM-5 기반 모델의 28개 레이어를 두 번 반복 실행해, 파라미터를 늘리지 않고 연산 깊이를 키웠습니다. Z.ai는 7,500억 파라미터 규모인 이 모델이 2조~3조 파라미터 모델에 견줄 지능을 낸다고 설명합니다.",
-            "속도는 한산한 시간대에 초당 최대 200토큰, 피크 시간대에 70~80토큰입니다. 약점도 밝혔습니다. 생각이 지나치게 길어지는 '마라톤 사고' 루프에 빠지는 경향이 있습니다. 코딩 플랜과 ZCode, 채팅에서 먼저 쓸 수 있고 API는 준비 중이며, 가중치는 안전 보강을 마친 뒤 공개할 계획입니다."
-          ],
-          "sourceUrl": "https://z.ai/blog/glm-5.4"
-        },
-        {
-          "title": "오픈AI, 사전학습 진척을 퍼플렉시티로 공개",
-          "paragraphs": [
-            "오픈AI 블로그에 올라온 글이 모델의 다음 토큰 예측력을 나타내는 퍼플렉시티를 업계 공통 지표로 삼자고 제안했습니다. 경쟁사에 현재 위치가 드러나는 부담이 있지만, 공통 안전 기준을 세우는 일이 더 급하다는 이유로 내부 측정값을 공개했습니다.",
-            "글에 따르면 로그 퍼플렉시티 약 0.76 모델로 올라서자 수학 미해결 문제에서 획기적인 결과가 나오기 시작했고, 0.68~0.7 구간에서는 또 다른 큰 능력이 나타날 것으로 예상합니다. 다만 연구소마다 데이터가 달라 직접 비교가 어렵고, 추론 과정으로 얻는 성능 향상은 이 지표에 반영되지 않는다는 한계도 함께 적었습니다."
-          ],
-          "sourceUrl": "https://openai.com/index/perplexity-and-intelligence/"
-        },
-        {
-          "title": "젠슨 황, 엔비디아 CEO로 복귀",
-          "paragraphs": [
-            "엔비디아 이사회가 만장일치로 젠슨 황을 사장 겸 CEO, 이사로 복귀시켰습니다. 이사회는 여러 차례 논의 끝에 황의 솔직성과 리더십을 신뢰하게 됐다고 밝혔습니다. 임시 CEO를 맡았던 콜레트 크레스는 CFO 역할을 이어 갑니다.",
-            "사안이 끝난 것은 아닙니다. 황이 외국 정보기관 공작의 표적이 됐다는 보도와 관련한 독립 이사 위원회의 조사는 결론이 날 때까지 계속됩니다. 엔비디아는 국가안보·수출통제 위원회도 새로 꾸렸고, 최고 컴플라이언스 책임자를 찾고 있습니다."
-          ],
-          "sourceUrl": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
-        },
-        {
-          "title": "리만 가설 940쪽 수기 원고, 공개 직후 검증대에",
-          "paragraphs": [
-            "11월 20일에는 AI와 Lean으로 만든 알푀게의 증명 외에 또 하나의 리만 가설 증명 시도가 나왔습니다. 알레산드로 마술로가 사람의 손으로 쓴 940쪽 원고입니다. 수학자 존 바에즈가 이 원고의 전략과 지금까지 제기된 문제를 쉽게 정리했습니다.",
-            "공개 몇 시간 만에 반론이 나왔습니다. 에릭 나슬룬드가 이끈 AI 보조 검토는 소수 2 근처에서 정리의 예측이 어긋난다고 주장했고, 함수해석 단계의 오류를 지적한 참가자들도 있습니다. 이 반론들이 맞는지는 아직 확정되지 않았습니다. 원고는 초안이며, 일반화 리만 가설을 최종 도출해야 할 13장은 아직 자리표시자만 들어 있습니다."
-          ],
-          "sourceUrl": "https://johncarlosbaez.wordpress.com/2026/11/22/masullo-on-the-riemann-hypothesis/"
-        },
-        {
-          "title": "AI 65종에게 12만 번 물었더니 조언이 똑같았다",
-          "paragraphs": [
-            "30개 회사의 AI 65종에게 일상적인 질문을 12만 7,918번 던진 실험이 공개됐습니다. 인생 책을 추천해 달라고 하면 100번 중 73번은 '죽음의 수용소에서'가 나왔고, 1만 달러 투자처를 물으면 98%가 인덱스 펀드를 답했습니다. 가상 인물을 만들게 하면 69%가 정확히 34세였습니다.",
-            "실험자는 한 공개 모델의 학습 단계를 추적해, 이런 편향이 어시스턴트로 훈련되는 단계에서 나타난다고 분석했습니다. 다른 답을 얻으려면 자기 상황을 구체적으로 알려 주거나 선택지 10개를 받아 직접 고르는 편이 낫습니다. \"독창적으로 답해 줘\"라는 요청은 효과가 없었습니다."
-          ],
-          "sourceUrl": "https://a90.com/experiments/same-advice/"
-        },
-        {
-          "title": "Localcode, 맥에서 명령 하나로 도는 로컬 코딩 에이전트",
-          "paragraphs": [
-            "Localcode는 애플 실리콘 맥에서 로컬 모델로 코딩 에이전트를 돌리는 Apache 2.0 오픈소스입니다. 파일 수정, 테스트와 빌드, Git 명령을 프로젝트 안에서 알아서 실행하고, 프로젝트 밖을 건드릴 때는 먼저 묻습니다.",
-            "Gemma 4, Qwen 3.8, Inkling 2 Mini, DeepSeek V4 Flash 등 12개 모델을 지원합니다. macOS 13 이상과 통합 메모리 16GB 이상이 필요합니다. 이미 읽은 파일을 다시 쓸 때는 생성 대신 복사하는 방식으로 재작성 속도를 3.5~4배 높였다고 합니다."
-          ],
-          "sourceUrl": "https://github.com/mjwsolo/localcode"
-        },
-        {
-          "title": "Words, AI 응답을 위한 고속 마크다운 렌더러",
-          "paragraphs": [
-            "Pierre가 스트리밍 마크다운 렌더러 @pierre/words를 베타로 공개했습니다. WebAssembly Text로 작성했고, GitHub 스타일 마크다운을 HTML로 바로 렌더링하며 점진 업데이트를 지원합니다.",
-            "공식 벤치마크에서 문서 렌더링 속도는 초당 449.2MiB로, markdown-it의 26.1MiB보다 크게 빨랐습니다. 토큰이 계속 들어오는 채팅 UI를 만든다면 살펴볼 만합니다. 수치는 개발사가 직접 측정한 값입니다."
-          ],
-          "sourceUrl": "https://diffs.com/words"
-        },
-        {
-          "title": "Worker 755, 내가 LLM의 서브에이전트가 되는 게임",
-          "paragraphs": [
-            "Worker 755는 실제 LLM이 관리자가 되고 플레이어가 그 서브에이전트가 되는 브라우저 게임입니다. 클로드, GPT, 제미나이 등이 내린 지시가 터미널에 도착하면 90초 안에 수행해야 하고, 관리자는 결과를 검토해 수정 지시와 사고 보고서, 인사 평가까지 작성합니다.",
-            "사용자 'Dan'의 가족사진과 중요한 문서가 rm 한 번에 날아갈 수 있는 설정이라, 에이전트에게 권한을 맡길 때의 위험을 반대편 입장에서 체험하게 됩니다."
-          ],
-          "sourceUrl": "https://github.com/gulivan/worker755"
         }
       ]
     }
