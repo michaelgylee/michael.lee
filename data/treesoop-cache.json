@@ -1,8 +1,84 @@
 {
   "version": "3.3.0",
-  "generated_at": "2026-12-03T11:35:07Z",
-  "generated_kst": "2026-12-03 20:35:07",
+  "generated_at": "2026-12-04T07:56:04Z",
+  "generated_kst": "2026-12-04 16:56:04",
   "posts": [
+    {
+      "date": "2026-12-04",
+      "postUrl": "https://treesoop.com/blog/ai-news-2026-12-04",
+      "entries": [
+        {
+          "title": "오픈AI \"기업의 고성능 모델 사용, 7개월 새 3.5배\"",
+          "paragraphs": [
+            "오픈AI 경제연구팀이 기업 사용자가 프런티어 추론 모델을 어떻게 쓰는지 분석한 보고서를 냈습니다. 올해 GPT-5.5(4월), GPT-5.6(7월), GPT-6(9월) 출시 전후를 비교한 결과, 4월 20일부터 11월 22일 사이 활성 기업 사용자 1인당 주간 프런티어 모델 요청은 3.5배 늘었습니다. 같은 기간 전체 요청 증가는 1.4배에 그쳤습니다.",
+            "엔지니어링·IT 같은 기술 직군이 영업·행정보다 고성능 모델을 더 자주 썼고, GDPval 벤치마크에서 성능 향상 폭이 큰 부서일수록 프런티어 모델 사용 비중도 빠르게 늘었습니다(19개 부서 기준 상관계수 0.34). 모델이 실제로 좋아진 업무에서 사람들이 바로 비싼 모델로 옮겨 간다는 뜻입니다."
+          ],
+          "sourceUrl": "https://openai.com/index/the-demand-for-frontier-intelligence"
+        },
+        {
+          "title": "챗GPT에 세일즈포스 영업·마케팅 업무가 들어온다",
+          "paragraphs": [
+            "오픈AI와 세일즈포스가 파트너십을 넓혔습니다. 베타로 나온 새 세일즈포스 플러그인은 Sales Cloud에 더해 Marketing Cloud, Revenue Cloud 워크플로까지 챗GPT 안으로 가져옵니다. 파이프라인 리스크 검토, 미팅 준비, 캠페인 성과 분석, 견적 작성과 승인 라우팅까지 챗GPT에서 처리할 수 있습니다.",
+            "눈여겨볼 부분은 오픈AI의 상시 에이전트 'dots'입니다. 챗GPT나 슬랙에서 일을 맡기면 대화 사이에도 세일즈포스 데이터를 끌어와 브리핑을 갱신하고 변경 사항을 먼저 알려 줍니다. 세일즈포스는 전 직원에게 ChatGPT Enterprise와 Codex를 배포합니다."
+          ],
+          "sourceUrl": "https://openai.com/index/expanding-our-salesforce-partnership"
+        },
+        {
+          "title": "엔비디아·스페이스X, 우주 데이터센터용 랙 '카이버 갤럭시' 공개",
+          "paragraphs": [
+            "엔비디아가 GTC DC 2026에서 스페이스X와 함께 설계한 궤도 데이터센터용 시스템 '카이버 갤럭시(Kyber Galaxy)'를 공개했습니다. 지상용 Vera Rubin NVL72의 약 3분의 1 크기에 Rubin GPU 72개와 Vera CPU 32개를 담아 같은 밀도를 냅니다.",
+            "엔비디아 이안 벅 부사장은 \"우주는 태양광이 무제한이고 확장 공간 제약이 없다\"며, 궤도 데이터센터가 지상의 추론 수요를 덜어 주고 위성 데이터를 바로 옆에서 처리할 수 있다고 설명했습니다. 지역 반대와 전력 부족으로 지상 데이터센터 건설이 막히는 상황에서 나온 대안입니다."
+          ],
+          "sourceUrl": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880"
+        },
+        {
+          "title": "인튜이트, 오픈AI와 만든 보안 리뷰 AI '나이트팔콘' 오픈소스로",
+          "paragraphs": [
+            "인튜이트와 오픈AI가 여러 서비스와 저장소에 걸친 업무 흐름의 보안 구멍을 찾는 시스템 나이트팔콘(NightFalcon)을 만들어 오픈소스로 공개했습니다. Daybreak Red·Blue의 오픈AI 모델을 조합해 권한 누락, 과도한 권한, 인증 누락이 실제 비즈니스 흐름에 어떤 영향을 주는지 추적합니다.",
+            "예컨대 경비 정산에서 남의 승인된 금액을 50달러에서 500달러로 바꿔도 재승인이 안 걸리는 식의 문제를 찾습니다. 인튜이트 자체 사용에서 탐지 결과의 87%가 실제 취약점으로 확인돼 수정됐다고 합니다. AI로 코드가 빨리 늘어나는 팀이라면 참고할 만합니다."
+          ],
+          "sourceUrl": "https://openai.com/business/customer-stories/intuit"
+        },
+        {
+          "title": "드와케시 \"앤트로픽·오픈AI는 내부 모델을 먼저 공개해야\"",
+          "paragraphs": [
+            "드와케시 파텔이 다리오 아모데이의 '속도 조절' 에세이에 대한 수정안을 냈습니다. 아모데이는 새로 학습한 모델을 다음 모델 개발에 쓰기 전 60~90일 대기 기간을 두자고 제안했는데, 파텔은 여기에 \"그 기간 동안 모델을 대중에 공개해야 한다\"는 조건을 붙이자고 주장합니다.",
+            "내부에서만 쓰는 최고 모델과 외부에 공개된 모델 사이의 격차가 커지면 정렬 검증, 대중·정부의 인식, 권력 집중 문제가 모두 악화된다는 논리입니다. 연구소 내부 모델 공개를 둘러싼 논쟁이 정책 제안 수준으로 구체화되고 있습니다."
+          ],
+          "sourceUrl": "https://www.dwarkesh.com/p/no-internal-external-gap"
+        },
+        {
+          "title": "open-primeagent: 에이전트가 배운 걸 AGENTS.md로 공유",
+          "paragraphs": [
+            "Claude Code는 ~/.claude에, Codex는 ~/.codex에 저장소 지식을 남기기 때문에 에이전트를 바꾸거나 팀원이 열면 처음부터 다시 배워야 합니다. open-primeagent는 에이전트가 배운 규칙을 저장소의 AGENTS.md/CLAUDE.md 안 표시된 블록에 기록해 코드와 함께 커밋되게 합니다.",
+            "측정 결과도 공개했습니다. 다시 찾기 어려운 규칙의 경우 다른 Claude Code 세션의 턴과 시간이 각각 51% 줄었고, 받는 쪽을 Codex로 바꿔도 규칙을 5번 중 5번 따랐습니다. claude mcp add opa -- uvx open-primeagent로 설치합니다."
+          ],
+          "sourceUrl": "https://news.hada.io/topic?id=38309"
+        },
+        {
+          "title": "\"쓰라린 교훈이 당신의 AI 팩토리를 집어삼켰다\"",
+          "paragraphs": [
+            "프롬프트 엔지니어링, 스펙 주도 개발, 랄프 루프, 소프트웨어 팩토리까지 우리가 만든 AI 워크플로는 다음 모델이 나올 때마다 쓸모가 없어진다는 글입니다. 저자는 \"어떤 하네스나 도메인 지식을 얹어도 결국 더 크고 똑똑한 모델이 이긴다\"는 쓰라린 교훈(bitter lesson)을 근거로 듭니다.",
+            "근거도 구체적입니다. Dan Luu의 실험에서 인기 테스트 스킬이 \"추가 지시 없음\"보다 성과가 낮았고, TDD를 시키면 에이전트가 더 못했다는 측정도 있습니다. 무거운 워크플로를 붙이기 전에 그게 어떤 모델 한계를 메우려던 것인지 다시 따져 보라는 조언입니다."
+          ],
+          "sourceUrl": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/"
+        },
+        {
+          "title": "스티브 예게 \"팩토리의 마지막 병목은 사람의 주의력\"",
+          "paragraphs": [
+            "Gas Town으로 소프트웨어 팩토리를 처음 띄운 스티브 예게가 1년 회고를 올렸습니다. 다섯 번 갈아엎고 여섯 번째 팩토리에서야 안정됐고, 5천억 토큰 넘게 썼으며, Claude Ultra 22개를 11개로 줄였는데도 생산성은 더 높아졌다고 합니다.",
+            "그가 새로 깨달은 건 \"다른 제약이 사라지면 남는 건 사람의 주의력\"이라는 점입니다. 팩토리가 효율적일수록 작업이 사람의 결정을 기다리며 막히고, 그의 백로그에는 본인 판단을 기다리는 작업 수백 개가 쌓여 있다고 합니다. 스킬·머지 큐·배포 같은 기계 부분은 2년 안에 모델 속으로 사라질 것이라고 내다봤습니다.",
+            "오늘 뉴스의 공통점은 모델이 좋아질수록 사람이 정할 일과 붙여 둔 도구가 바뀐다는 것입니다. 나무숲(TreeSoop)은 이런 변화를 매일 정리해 AI를 업무에 쓰는 개발자와 팀에 전합니다. AI 도입이나 에이전트 구축이 고민이라면 treesoop.com에서 문의해 주세요.",
+            "관련 서비스: 기술 의사결정, 같이 짚어드립니다",
+            "2026년 12월 3일 AI 뉴스 — 아마존 Ergo, 오픈AI·AWS, 클로드 캐시 비용",
+            "포항공대, 카이스트 및 세계 TOP 1% 공대 출신 엔지니어로 구성된 AI-Native Team. Claude Code 기반 에이전트 개발 루프로 일하는 AI 개발사입니다.",
+            "경기도 성남시 분당구 판교역로 109A동 143호네이버 지도에서 보기 →070-8064-3349official@treesoop.com카카오톡 채널GitHubLinkedIn© 2026 TreeSoop. All rights reserved.",
+            "트리숲"
+          ],
+          "sourceUrl": "https://twitter.com/Steve_Yegge/status/2127977854944288923"
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "postUrl": "https://treesoop.com/blog/ai-news-2026-12-03",
@@ -364,26 +440,6 @@
             "트리숲"
           ],
           "sourceUrl": "https://news.hada.io/topic?id=37932"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "postUrl": "https://treesoop.com/blog/ai-news-2026-11-27",
-      "entries": [
-        {
-          "title": "책임감 있는 사람일수록 도구를 쓴다",
-          "paragraphs": [
-            "LLM은 키보드 앞의 엔지니어를 증폭시킨다는 글입니다. 호기심 많은 개발자는 더 많이 만들고 검증하지만, 대충 하는 사람은 그대로 묻어간다는 주장으로, AI 활용 역량에 투자해야 하는 이유를 설명합니다.",
-            "나무숲은 매일 AI 개발 실무에 바로 쓸 수 있는 소식을 골라 전합니다. AI 도입이나 자동화가 고민이라면 treesoop.com에서 문의해 주세요.",
-            "관련 서비스: 기술 의사결정, 같이 짚어드립니다",
-            "vLLM 사용법 2026 — Ollama와 갈라서는 선은 처리량이 아니라 메모리 산술이다",
-            "2026년 11월 28일 AI 뉴스 — 구글 Workspace MCP 의무화, 딥마인드 에이전트 실험, GPT-6.2 추론 감소",
-            "포항공대, 카이스트 및 세계 TOP 1% 공대 출신 엔지니어로 구성된 AI-Native Team. Claude Code 기반 에이전트 개발 루프로 일하는 AI 개발사입니다.",
-            "경기도 성남시 분당구 판교역로 109A동 143호네이버 지도에서 보기 →070-8064-3349official@treesoop.com카카오톡 채널GitHubLinkedIn© 2026 TreeSoop. All rights reserved.",
-            "트리숲"
-          ],
-          "sourceUrl": "https://www.iankduncan.com/engineering/2026-11-19-smart-people-who-give-a-shit-use-tools"
         }
       ]
     }
