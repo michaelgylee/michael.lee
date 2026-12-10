@@ -1,8 +1,78 @@
 {
   "version": "3.3.0",
-  "generated_at": "2026-12-09T16:41:38Z",
-  "generated_kst": "2026-12-10 01:41:38",
+  "generated_at": "2026-12-10T06:54:32Z",
+  "generated_kst": "2026-12-10 15:54:32",
   "posts": [
+    {
+      "date": "2026-12-10",
+      "postUrl": "https://treesoop.com/blog/ai-news-2026-12-10",
+      "entries": [
+        {
+          "title": "구글, Nano Banana 3 공개",
+          "paragraphs": [
+            "구글 딥마인드가 이미지 모델 Nano Banana 3를 내놨습니다. 구글은 \"지금까지 가장 정밀한 이미지 모델\"이라고 소개합니다. 핵심은 이미지 속 객체를 하나하나 따로 인식해서 나머지 장면은 그대로 둔 채 원하는 부분만 고칠 수 있다는 점입니다. 포스터의 헤드라인만 바꾸거나, 제품 위치를 옮기면 조명이 따라서 맞춰지거나, 헥스 코드로 정확한 색을 지정하는 식의 편집이 가능합니다.",
+            "투명 배경 출력, 여러 장에 걸친 캐릭터 일관성, 여러 차례 수정을 거쳐도 품질이 무너지지 않는 멀티턴 편집도 이번 버전에서 강화됐습니다. Gemini 앱뿐 아니라 Google AI Studio와 Gemini API에서도 바로 쓸 수 있어서, 이미지 생성 파이프라인을 운영 중인 팀이라면 기존 모델과 나란히 비교해 볼 만합니다."
+          ],
+          "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+        },
+        {
+          "title": "도널드 크누스의 강연 \"Claude and The Art of Computer Programming\"",
+          "paragraphs": [
+            "도널드 크누스가 올해 크리스마스 강연 주제로 Claude를 골랐고, 현장을 지켜본 사람이 쓴 후기가 LessWrong에 올라왔습니다. 크누스는 섀넌일까, 모네일까 하고 청중을 놀리다가 \"그 새로운 Claude\"라고 밝히며 강연을 시작했습니다. 이어서 2022년 무렵 LLM을 향한 회의적인 시선부터 자신이 모은 챗봇 환각 사례까지, LLM과 만나 온 과정을 순서대로 풀어놨습니다.",
+            "흥미로운 대목은 그다음입니다. 2025년 말부터 크누스 책의 오류 제보가 급증했는데, 대부분 LLM을 활용한 제보였습니다. 오류마다 2.56달러 수표를 보내 주던 전통이 감당하기 어려울 만큼 쌓였고, 곧 각 장 끝에 남겨 둔 \"향후 연구\" 문제의 답까지 AI가 내놓기 시작했다고 합니다. 컴퓨터 과학을 상징하는 인물이 AI 보조 연구의 파급력을 직접 겪고 있다는 점에서 의미 있는 기록입니다."
+          ],
+          "sourceUrl": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
+        },
+        {
+          "title": "OpenRouter, State of AI 2026 보고서",
+          "paragraphs": [
+            "OpenRouter가 3.13경(quadrillion) 토큰 규모의 실제 트래픽을 바탕으로 2026년 AI 사용 현황 보고서를 공개했습니다. 2025년 12월 첫 주 5.4조 토큰이던 주간 처리량이 2026년 11월 마지막 주에는 250조 토큰으로 늘었습니다. 1년 사이 토큰 사용량은 약 25배가 됐습니다.",
+            "보고서가 꼽은 첫 번째 원인은 자율 에이전트입니다. 에이전트는 한 작업에 모델을 수십, 수백 번 호출하며 자기 작업을 되풀이해 읽기 때문에 입력, 출력, 캐시 토큰 사이의 가격 차이가 비용을 좌우하게 됐습니다. 두 번째 원인은 오픈웨이트 모델의 약진입니다. 오픈웨이트 모델의 토큰 점유율은 31%에서 11월 말 78%까지 올라왔습니다. 연초부터 11월까지 유료 토큰은 52배 늘었지만 지출은 8.4배 늘었고, 토큰당 평균 가격은 84% 떨어졌습니다. 모델 선택이나 AI 비용 계획을 세울 때 근거 자료로 쓰기 좋습니다."
+          ],
+          "sourceUrl": "https://openrouter.ai/state-of-ai/2026"
+        },
+        {
+          "title": "로컬 LLM 개발, 이제 현실이 됐나",
+          "paragraphs": [
+            "한 개발자가 12월 4일 나온 Qwen4 35B A3B(활성 파라미터 30억)를 로컬에서 돌려 실제 업무 과제에 투입하고, Copilot \"auto\"가 고른 GPT 모델과 비교한 글입니다. 계획 단계는 Qwen4가 4분 30초, GPT가 5분으로 비슷했습니다. 다만 요구사항이 빈 곳을 짐작해 채우는 능력에서는 GPT가 앞섰고, Copilot 리뷰에서도 Qwen4 결과물에만 보안 관련 이슈 2건이 나왔습니다.",
+            "저자의 결론은 \"가능하다, 다만\"입니다. 코드 생성 능력 자체가 떨어진다기보다 의도를 추측하는 힘이 약하므로 요구사항을 더 꼼꼼히 써 주면 충분히 대체할 수 있다는 것입니다. 그래서 계획은 프런티어 모델에 맡기고 구현은 로컬 모델에 맡기는 조합을 제안합니다. 이렇게 하면 토큰 지출을 크게 줄일 수 있다는 계산입니다. API 비용이 부담되는 팀이라면 참고할 만한 실험입니다."
+          ],
+          "sourceUrl": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/"
+        },
+        {
+          "title": "오픈AI, 코덱스로 치명적 취약점 대응을 확장",
+          "paragraphs": [
+            "오픈AI가 취약점 제보를 받는 쪽에서 Codex를 어떻게 쓰는지 공개했습니다. Searchlight Cyber 연구진이 Codex와 오픈AI의 Daybreak 모델로 Windows .NET에서 찾아낸 취약점 \"NemesIIS\"는 Microsoft Exchange Server와 SharePoint Server가 함께 쓰는 소프트웨어의 논리 결함이 연쇄된 것이었습니다. 두 제품이 이 소프트웨어를 다르게 쓰기 때문에 한쪽의 위험도만으로 다른 쪽을 판단할 수 없었습니다.",
+            "오픈AI는 Codex로 두 제품의 바이너리를 분석해 Exchange에서는 인증 없이 원격 코드 실행이 가능하고, SharePoint에서는 콘텐츠 편집 권한이 있어야 한다는 차이를 확인했습니다. 결과는 마이크로소프트와 미국 CISA에 함께 보고했고, 패치가 나오기 전까지 쓸 임시 방어책도 Codex로 설계하고 검증했습니다. AI가 수십 년 된 소프트웨어의 결함을 빠르게 드러내는 만큼 방어하는 쪽에 남은 시간도 짧아진다는 문제의식이 담겨 있습니다."
+          ],
+          "sourceUrl": "https://openai.com/index/vulnerability-response-with-ai"
+        },
+        {
+          "title": "나이앤틱 스페이셜, 피지컬 AI 파운데이션 모델 Vega",
+          "paragraphs": [
+            "나이앤틱 스페이셜이 피지컬 AI용 파운데이션 모델 Vega를 발표했습니다. 생성 모델이 그럴듯한 세계를 상상한다면, Vega는 실제 공간을 미터 단위로 정확하게 복원하고 그 안에서 기계의 위치를 찾아내는 데 집중합니다.",
+            "수치가 인상적입니다. 1분짜리 360도 영상을 1분 만에, 25에이커 드론 촬영 데이터를 2분 안에 복원하고, 샌프란시스코 전체를 150억 개 가우시안 스플랫으로 주말 동안 재구성했다고 합니다. 야간, 극단적인 시점, 몇 년 전 사진까지 하나의 지도와 매칭하는 시각 측위도 지원합니다. 현장 점검, 로봇 내비게이션처럼 실제 공간을 다루는 AI 서비스에 바로 연결되는 기술입니다."
+          ],
+          "sourceUrl": "https://www.nianticspatial.com/blog/vega"
+        },
+        {
+          "title": "GitHub Next, 코드를 읽지 않고 변경을 리뷰하는 Projections",
+          "paragraphs": [
+            "GitHub Next가 실험 프로젝트 Projections를 공개했습니다. \"이제 코드가 너무 많아서 한 줄씩 다 읽을 수는 없다\"는 문제의식에서 출발해, 코드베이스의 구조를 반복 가능한 시각적 표현으로 만들고 PR 전후를 비교해서 보여 줍니다.",
+            "각 projection은 시스템을 JSON으로 뽑아내는 Extractor, 두 추출 결과를 비교하는 Comparator(CEL 규칙으로 직접 정의 가능), 브라우저에서 보여 주는 Renderer로 이루어집니다. 에이전트에게 설정 문서 링크를 주고 \"내 코드베이스에 맞는 projection을 만들어 달라\"고 하면 바로 시작할 수 있습니다. AI가 만든 큰 PR을 리뷰하느라 지친 팀에게 도움이 될 만한 접근입니다."
+          ],
+          "sourceUrl": "https://github.com/githubnext/projections"
+        },
+        {
+          "title": "LangBot, 메신저용 에이전트 봇 플랫폼",
+          "paragraphs": [
+            "LangBot은 LLM을 여러 메신저에 연결해 에이전트형 봇을 만드는 오픈소스 플랫폼입니다. Discord, Telegram, Slack, LINE, WeChat, Lark, DingTalk 등을 하나의 코드베이스로 지원합니다. 멀티턴 대화, 도구 호출, RAG 지식베이스를 기본으로 갖추고 있고 Dify, Coze, n8n, Langflow와도 연동됩니다.",
+            "최근에는 메시지, 명령, 스케줄, 웹훅을 시작점으로 하는 비주얼 워크플로 기능(베타)도 추가됐습니다. 수백 개의 플러그인과 MCP 지원, 웹 관리 패널, 접근 제어와 속도 제한 같은 운영 기능도 있어 사내 봇이나 고객 응대 봇을 빠르게 만들 때 출발점으로 쓸 수 있습니다."
+          ],
+          "sourceUrl": "https://github.com/langbot-app/LangBot"
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "postUrl": "https://treesoop.com/blog/ai-news-2026-12-09",
@@ -71,6 +141,7 @@
             "나무숲(TreeSoop)은 AI 에이전트와 자동화로 팀의 반복 업무를 줄이는 일을 돕습니다. 사내에 AI 개발 도구나 에이전트를 도입하려 한다면 treesoop.com에서 문의해 주세요.",
             "관련 서비스: 기술 의사결정, 같이 짚어드립니다",
             "AI 데이터 파이프라인 구축 4단계, 데이터 파이프라인 자동화가 깨지는 3곳과 도구 선택표",
+            "AI 에이전트 구축 절차 2026, 권한 경계 4단계로 끊어서 세운다",
             "포항공대, 카이스트 및 세계 TOP 1% 공대 출신 엔지니어로 구성된 AI-Native Team. Claude Code 기반 에이전트 개발 루프로 일하는 AI 개발사입니다.",
             "경기도 성남시 분당구 판교역로 109A동 143호네이버 지도에서 보기 →070-8064-3349official@treesoop.com카카오톡 채널GitHubLinkedIn© 2026 TreeSoop. All rights reserved.",
             "트리숲"
@@ -385,76 +456,6 @@
             "트리숲"
           ],
           "sourceUrl": "https://twitter.com/Steve_Yegge/status/2127977854944288923"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "postUrl": "https://treesoop.com/blog/ai-news-2026-12-03",
-      "entries": [
-        {
-          "title": "아마존 첫 오픈웨이트 모델 Ergo",
-          "paragraphs": [
-            "아마존 Frontier Model Research 팀이 Ergo를 공개했습니다. 엔터프라이즈 에이전트와 소프트웨어 개발에 맞춘 추론 모델이고, 가중치를 통째로 풀었습니다. 무료 라이선스로 직접 돌리고, 파인튜닝하고, 상용 제품에 넣을 수 있습니다.",
-            "DeepSWE에서 74.2점으로 Kimi K3.1 Pro(77.9) 다음이고 Opus 5.5(71.3)와 GPT-6 Astra(71.2)보다 높게 나왔습니다. 아마존은 보고한 코딩 벤치마크 7개 모두에서 미국산 오픈웨이트 모델 1위라고 밝혔습니다. 속도와 비용도 강조합니다. AI SWE 과제 하나에 평균 14.3분, 1.41달러가 들어 Kimi K3.1 Pro보다 50% 빠르고 10%쯤 쌉니다. 가중치는 Hugging Face Amazon-FMR/Ergo에 있습니다."
-          ],
-          "sourceUrl": "https://www.aboutamazon.com/amazon-ergo"
-        },
-        {
-          "title": "오픈AI·AWS, re:Invent에서 협력 확대",
-          "paragraphs": [
-            "오픈AI가 re:Invent에 맞춰 AWS와의 협력을 넓혔습니다. 핵심은 보안입니다. 자격을 갖춘 AWS 고객은 Amazon Bedrock에서 Daybreak Red로 GPT-6 Cyber를, Daybreak Blue로 GPT-6 Sol·Luna를 써서 자기 앱의 취약점을 찾고 방어를 시험할 수 있습니다. GPT-6.2 Cyber도 곧 Bedrock에 들어옵니다.",
-            "AWS Continuum이 찾아낸 취약점과 근거를 Daybreak를 거쳐 코덱스로 가져와 패치를 검증하는 흐름도 생겼습니다. 두 회사 엔지니어가 고객 환경에 함께 들어가는 공동 엔지니어링 프로그램, 그리고 AWS AI Factories로 고객 데이터센터 안에서 오픈AI 모델을 돌리는 옵션도 발표했습니다. 오픈AI는 Bedrock에 들어온 지 6개월이 안 됐는데 가장 빠르게 큰 공급자가 됐다고 밝혔습니다."
-          ],
-          "sourceUrl": "https://openai.com/index/openai-aws-reinvent-2026"
-        },
-        {
-          "title": "챗GPT dots, 플러스 사용자 전 세계로",
-          "paragraphs": [
-            "오픈AI의 선제형 비서 dots가 전 세계 ChatGPT Plus 사용자에게 열렸습니다. EEA·영국·스위스까지 넓혀서 이제 Plus, Pro, Business Standard, Business Premium에서 쓸 수 있고 Enterprise에서는 기본으로 켜집니다.",
-            "dots는 시키는 일만 하는 게 아니라 맡은 책임을 계속 챙기는 비서입니다. 이메일·슬랙·팀즈·회의록에서 내가 한 약속을 추적해 후속 메일 초안을 쓰고, 평일 아침마다 캘린더와 메시지를 보고 오늘 결정할 일을 정리합니다. 영수증을 뒤져 가격이 내려간 물건의 환불이나 가격 보상을 찾아 주는 식의 개인 업무도 합니다."
-          ],
-          "sourceUrl": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
-        },
-        {
-          "title": "클로드 5분 캐시, 쉬는 사이 청구액 23%가 날아갔다",
-          "paragraphs": [
-            "Requesty가 10월 24일부터 11월 22일까지 30일 동안 코딩 에이전트 트래픽을 분석했습니다. 클로드 코드, OpenCode, 코덱스, Pi, Kilo를 합쳐 보니 클로드 청구액의 23.1%가 개발자가 자리를 비운 사이 만료된 프롬프트 캐시를 다시 쓰는 데 들었습니다. GPT는 9.3%였습니다.",
-            "차이는 기본 TTL에서 나옵니다. 클로드는 5분, GPT는 30분입니다. 5~30분 쉬었을 때 클로드는 청구액의 15.2%를, GPT는 0.8%를 잃었습니다. 21만 토큰짜리 Opus 5.5 세션에서 8분 쉬면 0.04달러짜리 캐시 읽기가 1.05달러짜리 캐시 쓰기로 바뀝니다. 실측으로도 앤트로픽 API의 캐시 적중률은 5분 직전 98.4%에서 5분 15초 이후 6.5%로 뚝 떨어졌습니다. 긴 세션이라면 1시간 TTL 옵션을 검토할 만합니다."
-          ],
-          "sourceUrl": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
-        },
-        {
-          "title": "딥마인드 CellGemma, 세포 반응을 예측하는 오픈 모델",
-          "paragraphs": [
-            "구글 딥마인드가 CellGemma를 공개했습니다. 사람 세포가 약물에 어떻게 반응하는지 예측하는 모델로, 연구자가 수천 가지 치료 전략을 실험실에 들어가기 전에 가상으로 시험할 수 있게 해 줍니다. 목표는 새 항암 치료제 발굴을 앞당기는 것입니다.",
-            "Gemma 4 E4B 아키텍처 위에 만들어서 워크스테이션 GPU 한 장으로 대규모 가상 스크리닝을 돌릴 수 있습니다. 논문과 Colab 노트북, Hugging Face 데모가 함께 나왔습니다."
-          ],
-          "sourceUrl": "https://deepmind.google/models/gemma/cellgemma/"
-        },
-        {
-          "title": "Caveling-2-Mini, 생각을 줄인 Inkling 2 Mini",
-          "paragraphs": [
-            "씽킹머신의 Inkling-2-Mini는 총 26B, 활성 3.4B 파라미터의 루프형 MoE에 100만 토큰 컨텍스트를 갖춘 작은 모델입니다. 다만 답을 몇 번씩 다시 확인하느라 오래 생각하는 게 약점이었습니다. caveman.so가 이걸 후학습해서 반복 자기 검증과 막다른 추론을 덜어낸 Caveling-2-Mini를 내놨습니다.",
-            "2D 웹 RPG를 만든 뒤 Three.js 3D 버전으로 바꾸는 과제에서 Caveling-2-Mini는 16만 7천 토큰, 19.5분에 끝냈습니다. 원본은 33만 7천 토큰, 41.3분이 걸렸습니다. 토큰은 50% 덜 쓰고 2.12배 빨랐는데 정확도는 거의 그대로입니다. 프롬프트와 가중치가 같이 공개됐습니다."
-          ],
-          "sourceUrl": "https://caveman.so/news/introducing-caveling-2-mini"
-        },
-        {
-          "title": "사이먼 윌리슨 \"그림은 이미지 모델보다 코드로\"",
-          "paragraphs": [
-            "사이먼 윌리슨이 2026년 하반기 프런티어 LLM들이 시각 추론과 디자인을 훨씬 잘하게 됐다고 짚었습니다. 그래서 이미지 생성 모델 대신 텍스트 모델에게 SVG나 HTML 캔버스 코드로 그림을 그리게 하는 편이 더 쓸모 있다는 주장입니다.",
-            "예시로 Gemini 4 Neon에게 카카포 복원 사업 홍보 포스터를 1970년대 그래픽 스타일 SVG로 만들게 했습니다. 모델이 검색으로 사실을 확인해 넣었고, 결과물은 텍스트를 바로 고치거나 Inkscape·일러스트레이터로 열어 손볼 수 있습니다. 다이어그램이나 문서용 그림이 필요할 때 바로 써먹을 수 있는 방법입니다."
-          ],
-          "sourceUrl": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
-        },
-        {
-          "title": "AI가 쓰는 쓰레기 코드, 순위를 매겼다",
-          "paragraphs": [
-            "Ohad Ravid가 LLM이 자주 만드는 '슬롭' 코드 패턴을 모아 위험도별로 정리했습니다. 슬롭은 통계적으로는 그럴듯하지만 아무 가치가 없는 코드를 말합니다. 그는 지금도 코드를 직접 읽는다며 실제로 본 패턴과 해결책을 함께 적었습니다.",
-            "뭐든 다 하는 MacGyver Class, 겉만 있는 Load-bearing Façade, 일어날 수 없는 경우까지 검사하는 Paranoia-Driven Tests, 몰래 딕셔너리를 끼워 넣는 Sneaky Dict Side Dish, 정규식으로 XML 파싱하기 등이 목록에 있습니다. AI가 짠 코드를 리뷰할 때 체크리스트로 쓰기 좋습니다."
-          ],
-          "sourceUrl": "https://ohadravid.github.io/posts/2026-11-list-of-slop/"
         }
       ]
     }
